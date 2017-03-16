@@ -4,6 +4,6 @@ Welcome to the hello-world wiki!
 
 <http://172.20.10.108>
 
-[internal-ref]
+[XTE Euler](http://172.20.10.108)
 
-[[how do I do that|internal-ref]]
+
